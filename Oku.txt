@@ -1,0 +1,41 @@
+NITRO CHRISTMAS — Bloxgifts (AdBlueMedia görev duvarı)
+
+DOSYALAR
+  index.html   sayfa iskeleti (sadece yapı)
+  style.css    tüm stiller (önbelleklenebilir tek dosya)
+  offers.js    AdBlueMedia offer feed istemcisi + yeşil görev butonları
+  app.js       ödül seçimi, Roblox profil onayı, görev ekranı, sohbet, sayaç, kar
+  assets/      arka plan, maskotlar, ikonlar, Rubik yazı tipleri, favicon
+  _old/index.single.html  eski tek dosyalık sürümün yedeği
+
+AKIŞ
+- Sayfa açılır: Nitro seçili gelir, kutuya "Your Discord Username.." yazılır ve
+  AdBlueMedia feed isteği (s1=nitro) hemen arka planda atılır.
+- 5,000 Robux seçilince: kutu "Your Roblox Username.." olur, aynı anda s1=robux
+  isteği atılır. 3-20 harf/rakam/alt çizgi yazınca mavi tık anında çıkar ve
+  Roblox profili arka planda çekilmeye başlar (yazarken 110 ms debounce).
+- Roblox: Next → "Confirm Your Profile" (avatar, görünen ad, @kullanıcı adı,
+  No / Yes!). Yes! → görev ekranı. Profil bulunamazsa hata + "Try another username".
+- Nitro: kullanıcı adını yazıp Next → doğrudan görev ekranı (onay adımı yok).
+- Görev ekranı: "Complete One Quest" + "Choose and complete just 1 quest below to
+  receive <ödül> - If one doesn't work, try another!" + yeşil butonlar.
+  Sol alttaki yuvarlak buton listeyi yeniler (cache atlanır, yeni feed isteği).
+- Canlı sohbet kutusu her zaman kilitlidir: hiçbir adımda açılmaz, placeholder
+  "Claim any prize to chat..." (baloncuk ikonu solda, kilit ikonu sağda).
+
+ADBLUEMEDIA
+  Feed: https://d3r33tlb373kwk.cloudfront.net/public/offers/feed.php
+  Parametreler: user_id=780011, api_key=fdddf31f8614d85007956a8a91c6c333,
+                s1=nitro|robux, s2= (boş)
+  - Yanıt: JSON dizi; her teklifte anchor, url, impression_url, payout vb.
+  - CORS açık (Access-Control-Allow-Origin: *) — düz fetch yeterli, JSONP gerekmez.
+  - Önbellek: (s1,s2) başına 5 dk; uçuşan istek paylaşılır; ön yükleme görev
+    ekranı açılınca anında kullanılır.
+  - Teklif listelenince ve tıklanınca impression_url pikseli oturum başına bir
+    kez çağrılır.
+  - Teklifler feed sırasıyla, en fazla 10 adet gösterilir.
+
+ÇALIŞTIRMA
+  Klasörü herhangi bir statik sunucuyla aç (ör. `npx serve .`) ya da index.html'e
+  çift tıkla. Roblox profil sorgusu r.jina.ai (ve http/https ise proxy.corsfix.com)
+  üzerinden yapılır; internet gerekir. Sonuçlar localStorage'da 6 saat önbelleklenir.
