@@ -1,0 +1,549 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self' data: 'unsafe-inline'; connect-src https://r.jina.ai https://proxy.corsfix.com; img-src 'self' data: https://wsrv.nl https://*.rbxcdn.com https://*.roblox.com; form-action 'none'; object-src 'none'"><title>Bloxgifts • Christmas Rewards</title><link rel=icon href="data:image/vnd.microsoft.icon;base64,[B64 len=20116]"><style>*,
+*::before,
+*::after {
+  letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-particle-layer img {
+    animation: none !important;
+    display: none;
+  }
+}
+
+html,
+body {
+  min-height: 100vh;
+  background-color: #06122e !important;
+  background-image:
+    linear-gradient(180deg, rgba(6, 18, 46, 0.08), rgba(6, 18, 46, 0.18)),
+    url("data:image/webp;base64,[B64 len=41680]") !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+body {
+  display: block !important;
+  text-rendering: optimizeLegibility;
+}
+
+.snowflake-layer {
+  display: none !important;
+}
+
+.brand-particle-layer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-base);
+  pointer-events: none;
+  overflow: hidden;
+  contain: strict;
+}
+
+.brand-particle-layer img {
+  position: absolute;
+  top: -7rem;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  object-fit: contain;
+  opacity: 0.2;
+  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.18));
+  animation: brand-particle-fall var(--duration) linear var(--delay) infinite;
+  will-change: transform;
+}
+
+.site-background {
+  background-image:
+    linear-gradient(180deg, rgba(6, 18, 46, 0.08), rgba(6, 18, 46, 0.18)),
+    url("data:image/webp;base64,[B64 len=41680]") !important;
+  transition: opacity 0.18s ease;
+}
+
+.reward-mode-discord .site-background {
+  background-image:
+    linear-gradient(180deg, rgba(6, 18, 46, 0.08), rgba(6, 18, 46, 0.18)),
+    url("data:image/webp;base64,[B64 len=41680]") !important;
+}
+
+.reward-mode-roblox .site-background {
+  background-image:
+    linear-gradient(180deg, rgba(8, 12, 26, 0.12), rgba(8, 12, 26, 0.24)),
+    url("data:image/webp;base64,[B64 len=41680]") !important;
+}
+
+.brand-particle-layer img:nth-child(3n) {
+  opacity: 0.13;
+}
+
+.brand-particle-layer img:nth-child(4n) {
+  opacity: 0.26;
+}
+
+.username-input-active .brand-particle-layer img {
+  animation-play-state: paused;
+}
+
+@keyframes brand-particle-fall {
+  from {
+    transform: translate3d(-50%, -12vh, 0) rotate(0);
+  }
+
+  to {
+    transform: translate3d(calc(-50% + var(--drift)), 122vh, 0) rotate(var(--rotation));
+  }
+}
+@font-face{font-family:Rubik;src:url(data:font/woff2;base64,[B64 len=47132]);font-weight:100 900}
+@font-face{font-family:Rubik;src:url(data:font/woff2;base64,[B64 len=25868]);font-weight:100 900;unicode-range:U+0100-024F}
+*{box-sizing:border-box}body,h1,h2{margin:0}body{font:14px Rubik,sans-serif;color:#111827}.site-background{position:fixed;inset:0;background:center/cover}main{display:flex;align-items:center;justify-content:center;min-height:100svh;gap:20px;padding:140px 12px}
+section,article,footer button,#menu,dialog{position:relative;border-radius:12px;background:#fffffff9;box-shadow:0 10px 24px #07122521}section{width:320px;height:423px;padding:10px 16px 16px;display:flex;flex-direction:column}
+h2{font-size:16px}b{color:#2563eb;font-size:19px;line-height:16px}small{font-size:10px;color:#47505e}i{display:inline-block;background:#16a34a;width:13px;height:11px;border-radius:60% 60% 60% 0}em{float:right;color:#169f68;font:12px Rubik}
+.box{background:#f1f5f9;margin-top:14px;border-radius:8px;flex:1;overflow:auto;padding:8px;scrollbar-width:none}
+details{border-radius:8px;margin-bottom:4px;padding:10px;font-size:12px}details[open]{background:white}summary{cursor:pointer;font-weight:600;list-style:none;padding-right:15px;position:relative}summary:after{content:"";border:solid #9ca3af;border-width:0 1.5px 1.5px 0;width:6px;height:6px;transform:rotate(45deg);position:absolute;right:4px;top:2px}details[open] summary:after{transform:rotate(225deg);top:6px}details div{margin-top:6px;color:#626974;line-height:19px}
+article{width:400px;padding:20px 20px 24px;text-align:center}#mascot{position:absolute;width:144px;height:144px;object-fit:contain;right:-28px;top:-144px;filter:drop-shadow(0 18px 24px #0f172a33);animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}
+h1{font-size:24px;line-height:30px}svg{vertical-align:-2px}.sub{color:#434957;margin:4px 0 20px;line-height:18px}
+button,input{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer}button:hover{filter:brightness(.97)}.cards,.row,label{display:flex;align-items:center;justify-content:center;gap:12px}.cards{height:180px;margin-bottom:18px}.cards button{position:relative;border-radius:8px;background:#f3f4f6;width:144px;height:178px;font-weight:600;transition:.2s;padding:8px}.cards img{display:block;margin:0 auto 8px;width:96px;height:96px;object-fit:contain;padding:10px;border-radius:12px;background:#f6ecd9;box-shadow:0 8px 22px #362a4b20,inset 0 0 0 1px #0001}.cards button:first-child img{background:#d9dffd}.cards span{display:block;font-size:12px;font-weight:400;color:#414957;margin-top:2px}.cards [aria-pressed=true]{background:#e7edff;transform:scale(1.045);z-index:1}.cards [aria-pressed=true]:after{content:"✓";position:absolute;right:-8px;top:-8px;color:white;background:#0766ff;transform:rotate(15deg);font:bold 17px/20px sans-serif;width:20px}
+.row{gap:8px}label,.locked{border:2px solid #e5e7eb;background:white;border-radius:8px;padding:0 9px;height:40px;gap:4px;color:#4b5563;flex:1;min-width:0}input{width:0;flex:1;outline:none;cursor:text;font-size:16px;padding:0}label:focus-within{border-color:#7090ff}#next,dialog button{background:#4969f3;color:white;border-radius:8px;height:40px;width:96px;font-weight:600;font-size:16px;box-shadow:0 3px 7px #0002}button:disabled{opacity:.55;cursor:default}
+.timer{position:absolute;bottom:-27px;left:-10px;width:144px;height:38px;display:flex;gap:7px;align-items:center;padding:0 10px;text-align:left;font-size:19px;background:linear-gradient(160deg,#ff5656,#8e1111);border:2px solid #b93636;color:white;border-radius:8px;box-shadow:0 3px 4px #0004;transform:rotate(1deg)}.timer small{display:block;font:600 8px Rubik;color:white;letter-spacing:1px}strong{display:block;font-size:13px;font-variant-numeric:tabular-nums}
+#messages{font:12px/16px monospace;color:#059669;padding:8px 14px}#messages div{margin-bottom:5px}u{font-weight:bold}.locked{margin-top:12px;flex:none;background:#f3f4f6;font-size:16px;line-height:36px}.locked:after{content:"🔒︎";float:right;color:#9097a2}
+footer,aside{position:fixed;bottom:16px;left:16px;z-index:5}footer button{display:block;width:240px;text-align:left;font-weight:600;height:47px;padding:0 12px}footer img{width:22px;vertical-align:middle;margin-right:8px}footer em{color:#9ca3af}#menu{position:absolute;bottom:54px}aside{left:auto;right:16px;background:#112542da;color:white;padding:7px 11px;font-size:12px;border-radius:8px}dialog{text-align:center;border:0;padding:24px;max-width:90vw}dialog::backdrop{background:#06122e99}
+@media(max-width:1100px){main{flex-direction:column;gap:48px;padding:165px 12px 110px}article{order:-1}article,section{width:min(400px,100%)}#mascot{right:0}footer button{width:132px}footer em{display:none}aside{font-size:10px;right:6px}footer{left:6px}.timer{left:0}}
+@media(max-width:420px){article{padding:18px 10px}h1{font-size:20px}.cards{gap:8px}.cards button{width:44%}input{font-size:13px}#next{width:72px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){#mascot{animation:none}}
+.timer{padding:0 8px;gap:6px}.timer strong{white-space:nowrap;font-size:12px}.timer svg{flex-shrink:0}#mascot{top:-129px}.locked:after{content:"";width:11px;height:10px;border-radius:2px;background:#959daa;margin:15px 3px 0 0;box-shadow:0 -5px 0 -2px #959daa}article{padding-bottom:22px}.cards img{padding:9px}
+@media(max-width:1100px){footer,aside{position:absolute;bottom:auto;top:calc(100% - 62px)}body{position:relative}.site-background{background-position:center;background-size:cover}aside{margin-top:10px}}
+
+.cards button{padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.cards button:first-child{justify-content:center}.cards button:last-child{padding-top:14px}.cards button:last-child img{padding:8.8px}.cards button:last-child{height:178px;transform-origin:center}.cards button:last-child:not([aria-pressed=true]){position:relative;top:-2px}
+.cards [aria-pressed=true]{transform:scale(1.05)}
+.cards img{padding:8.8px;border:1px solid #0f172a14;box-shadow:0 10px 22px #0f172a1a;background:#ffc34229;flex:none}
+.cards button:first-child img{background:#5865f21a}
+.cards button:not([aria-pressed=true]):hover{background:#e5e7ebb3}
+.cards button:active{transform:scale(.95)}
+.cards{margin-bottom:17px;position:relative;top:-1px}
+article{padding-bottom:23px}
+.timer{background:linear-gradient(135deg,#ef4444,#b91c1c 55%,#7f1d1d);border:1px solid #ffffff30;bottom:-28px;padding-left:10px}
+section{padding-top:12px}section h2{line-height:16px;margin-bottom:2px}
+section small{font-weight:500;color:#6b7280}
+.box{margin-top:12px}
+details{padding:8px 10px;margin-bottom:6px;line-height:16px}
+details:hover{background:#ffffff99}details[open]{background:white}
+details div{margin-top:5px}
+#messages{padding:8px 13px}
+#messages .talk{color:#111827}#messages .talk u{color:#5da9b9}
+.locked:after{width:13px;height:15px;margin-top:10px;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 16'%3E%3Cpath fill='%239ca3af' fill-rule='evenodd' d='M3 7V5a4 4 0 0 1 8 0v2h2v8H1V7zM5 7h4V5a2 2 0 0 0-4 0zM6 10v3h2v-3z'/%3E%3C/svg%3E") center/contain no-repeat}
+dialog{color:#111827;overflow-wrap:anywhere}
+@media(max-width:420px){.cards button{padding:12px 4px}.cards img{max-width:100%}}
+body.reward-mode-roblox .site-background{background-image:linear-gradient(180deg,rgba(6,18,46,.08),rgba(6,18,46,.18)),url("data:image/webp;base64,[B64 len=41680]") !important}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#snow span{position:absolute;top:-8px;aspect-ratio:1;border-radius:50%;background:white;box-shadow:0 0 5px #fff9;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate(-16px,-8px)}50%{transform:translate(18px,52vh)}100%{transform:translate(-16px,105vh)}}
+@media(prefers-reduced-motion:reduce){#snow{display:none}}
+.brand-particle-layer{opacity:.36}
+#messages{overflow-wrap:anywhere;overflow-anchor:none}
+#messages b{font:700 12px monospace;color:inherit}
+#messages u{cursor:default}
+h2 em{color:#59616e;font:500 12px Rubik}
+h2 em:before{content:'';display:inline-block;background:#3fbc7a;border-radius:3px;width:8px;height:8px;margin-right:4px}
+.locked{display:flex;align-items:center;gap:5px}
+.locked:after{display:none}
+.locked:has(input:disabled):after{display:block;margin:0}
+.locked:has(input:enabled){background:#fff}
+#send{padding:0;font-size:19px}
+#chatText{min-width:0}
+#messages u{text-decoration:none}#messages div{margin-bottom:6px}#messages{scrollbar-width:thin;scrollbar-color:#cbd5e1 transparent}
+
+/* profile confirm + username tick */
+label .tick{display:none;width:24px;height:24px;border-radius:6px;background:#2563eb;align-items:center;justify-content:center;flex:none;box-shadow:0 2px 6px #2563eb55}
+label.ok .tick{display:flex}
+#reward-view[hidden],#profile-view[hidden]{display:none}
+#profile-view{padding:2px 0 4px}
+#profile-view.failed .pf-avatar-wrap,#profile-view.failed .pf-actions{display:none}
+.pf-head{display:flex;align-items:center;justify-content:center;gap:8px;font-size:22px;font-weight:800;color:#0f172a;line-height:28px}
+.pf-head svg{flex:none}
+.pf-sub{color:#4b5563;font-size:14px;margin:6px 0 16px}
+.pf-avatar-wrap{position:relative;width:112px;height:112px;margin:0 auto 12px;border-radius:18px;overflow:hidden;background:#eef2f8;display:flex;align-items:center;justify-content:center}
+.pf-avatar{width:100%;height:100%;object-fit:cover;display:block}
+.pf-avatar[hidden]{display:none}
+.pf-spin{width:26px;height:26px;border-radius:50%;border:3px solid #cbd5e1;border-top-color:#2563eb;animation:pfspin .8s linear infinite}
+.pf-spin[hidden]{display:none}
+@keyframes pfspin{to{transform:rotate(360deg)}}
+.pf-initial{font-weight:800;font-size:42px;color:#2563eb;text-transform:uppercase}
+.pf-initial[hidden]{display:none}
+.pf-name{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#2563eb;font-size:21px;font-weight:800;line-height:26px;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.pf-name[hidden],.pf-user[hidden]{display:none}
+.pf-name:hover{text-decoration:underline}
+.pf-name svg{flex:none}
+.pf-user{color:#6b7280;font-size:15px;margin-top:1px}
+.pf-actions{display:flex;gap:12px;justify-content:center;margin-top:20px}
+.pf-actions button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:134px;height:46px;padding:0 18px;border-radius:10px;color:#fff;font-weight:700;font-size:17px;box-shadow:0 4px 10px #0f172a1f;transition:transform .12s,filter .12s}
+.pf-actions button:active{transform:scale(.97)}
+#pf-no{background:#e53434}
+#pf-yes{background:#12b352}
+#pf-yes:disabled{opacity:.55}
+.pf-actions button[hidden]{display:none}
+.pf-error{margin-top:14px;color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px 12px;font-size:14px;line-height:19px}
+.pf-error[hidden]{display:none}
+.pf-back{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;height:40px;padding:0 18px;border-radius:8px;background:#4969f3;color:#fff;font-weight:600;font-size:14px}
+.pf-back[hidden]{display:none}
+body.profile-mode #mascot{left:-24px;right:auto;top:-150px;width:150px;height:150px;animation:none}
+@media(max-width:1100px){body.profile-mode #mascot{left:-10px;top:-138px;width:136px;height:136px}}
+</style><body>
+<div class="site-background"></div>
+    <div class="brand-particle-layer" aria-hidden="true">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:3%;--size:42px;--delay:-4s;--duration:18s;--drift:38px;--rotation:300deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:8%;--size:56px;--delay:-15s;--duration:23s;--drift:-32px;--rotation:-340deg">
+      <img data-img="assets/wumpus-character.png" alt="" style="--x:14%;--size:54px;--delay:-9s;--duration:20s;--drift:54px;--rotation:280deg">
+      <img data-img="assets/robux-character.webp" alt="" style="--x:21%;--size:64px;--delay:-19s;--duration:27s;--drift:-46px;--rotation:-320deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:29%;--size:50px;--delay:-2s;--duration:21s;--drift:35px;--rotation:360deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:36%;--size:44px;--delay:-13s;--duration:19s;--drift:-40px;--rotation:-300deg">
+      <img data-img="assets/builderman-character.webp" alt="" style="--x:43%;--size:66px;--delay:-22s;--duration:29s;--drift:48px;--rotation:330deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:50%;--size:46px;--delay:-7s;--duration:22s;--drift:-30px;--rotation:-360deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:57%;--size:40px;--delay:-17s;--duration:20s;--drift:42px;--rotation:280deg">
+      <img data-img="assets/moderator-character.webp" alt="" style="--x:64%;--size:64px;--delay:-11s;--duration:26s;--drift:-52px;--rotation:-330deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:71%;--size:52px;--delay:-25s;--duration:30s;--drift:36px;--rotation:350deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:78%;--size:42px;--delay:-5s;--duration:18s;--drift:-38px;--rotation:-290deg">
+      <img data-img="assets/wumpus-character.png" alt="" style="--x:84%;--size:70px;--delay:-16s;--duration:28s;--drift:50px;--rotation:320deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:91%;--size:50px;--delay:-10s;--duration:21s;--drift:-44px;--rotation:-350deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:97%;--size:38px;--delay:-24s;--duration:31s;--drift:28px;--rotation:300deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:18%;--size:58px;--delay:-28s;--duration:33s;--drift:-36px;--rotation:-320deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:33%;--size:46px;--delay:-30s;--duration:35s;--drift:40px;--rotation:360deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:48%;--size:62px;--delay:-26s;--duration:32s;--drift:-48px;--rotation:-300deg">
+      <img data-img="assets/wumpus-character.png" alt="" style="--x:62%;--size:54px;--delay:-21s;--duration:27s;--drift:32px;--rotation:330deg">
+      <img data-img="assets/robux-character.webp" alt="" style="--x:76%;--size:68px;--delay:-29s;--duration:34s;--drift:-42px;--rotation:-360deg">
+      <img data-img="assets/nitro-icon.webp" alt="" style="--x:88%;--size:44px;--delay:-33s;--duration:36s;--drift:34px;--rotation:315deg">
+      <img data-img="assets/robux-icon.webp" alt="" style="--x:12%;--size:48px;--delay:-35s;--duration:37s;--drift:-39px;--rotation:-335deg">
+      <img data-img="assets/builderman-character.webp" alt="" style="--x:40%;--size:62px;--delay:-31s;--duration:34s;--drift:43px;--rotation:345deg">
+      <img data-img="assets/moderator-character.webp" alt="" style="--x:68%;--size:60px;--delay:-37s;--duration:39s;--drift:-45px;--rotation:-315deg">
+    </div>
+<div id="snow" aria-hidden="true"></div><main>
+<section><h2><b>?</b> <span data-en="Help" data-tr="Yardım"></span></h2><small data-en="Have questions or issues?" data-tr="Bir sorun mu var?"></small><div class=box id=faq></div></section>
+<article>
+<img id=mascot data-img="assets/wumpus-character.png" alt="">
+<div id="reward-view">
+<h1><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M2 7h20v5H2zM3 13h18v9H3z"/><path stroke="white" stroke-width="2" d="M12 7v15"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 7C3 10 2 1 7 2Q10 2 12 7C21 10 22 1 17 2Q14 2 12 7Z"/></svg> <span data-en="Choose Your Reward" data-tr="Ödülünü Seç"></span></h1>
+<div class=sub data-en="What do you want to earn today?" data-tr="Bugün ne kazanmak istersin?"></div>
+<div class=cards>
+<button aria-pressed=true><img data-img="assets/nitro-icon.webp" alt="">Nitro<span data-en="Get 1 month of Nitro!" data-tr="1 aylık Nitro!"></span></button>
+<button aria-pressed=false><img data-img="assets/robux-icon.webp" alt="">5,000 Robux<span data-en="Get 5,000 Robux instantly" data-tr="Hemen 5.000 Robux al"></span></button></div>
+<div class=row><label><svg width="17" height="18" viewBox="0 0 16 18" fill="currentColor"><circle cx="8" cy="5" r="4"/><rect x="1" y="10" width="14" height="7" rx="3"/></svg><input autocomplete=off maxlength=32 aria-label="Username"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></label><button id=next disabled><span data-en="Next" data-tr="İleri"></span> <svg width="16" height="14" viewBox="0 0 16 14" fill="white"><path d="M0 1v12l8-6zM8 1v12l8-6z"/></svg></button></div>
+</div>
+<div class=timer><svg width="17" height="16" viewBox="0 0 18 16"><path fill="white" d="M9 0L18 16H0Z"/><path stroke="#ce4545" stroke-width="2" d="M9 5v5m0 1v2"/></svg> <div><small data-en="EVENT ENDS IN" data-tr="KALAN SÜRE"></small><strong id=clock></strong></div></div>
+<div id="profile-view" hidden>
+<div class="pf-head"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0f172a"/><path d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Confirm Your Profile</span></div>
+<div class="pf-sub">Is this your Roblox account?</div>
+<div class="pf-avatar-wrap"><img id="pf-avatar" class="pf-avatar" hidden alt=""><span id="pf-loading" class="pf-spin" aria-hidden="true"></span><span id="pf-initial" class="pf-initial" hidden></span></div>
+<a id="pf-name" class="pf-name" href="#" target="_blank" rel="noopener noreferrer" hidden><span id="pf-display"></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"/><path d="M10 14L21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>
+<div id="pf-user" class="pf-user" hidden></div>
+<div class="pf-actions">
+<button id="pf-no" type="button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.7a2 2 0 0 0-2 1.7L2.3 12.7a2 2 0 0 0 2 2.3z"/><path d="M17 2h2.7A2.3 2.3 0 0 1 22 4.3v7A2.3 2.3 0 0 1 19.7 13H17"/></svg><span>No</span></button>
+<button id="pf-yes" type="button"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.3a2 2 0 0 0 2-1.7l1.4-9a2 2 0 0 0-2-2.3z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg><span>Yes!</span></button>
+</div>
+<div id="pf-error" class="pf-error" hidden></div>
+<button id="pf-back" class="pf-back" type="button" hidden>&larr; Try another username</button>
+</div>
+</article>
+<section><h2><i></i> <span data-en="Live Chat" data-tr="Canlı Sohbet"></span><em>online</em></h2><small data-en="Talk to other Players" data-tr="Diğer oyuncularla konuş"></small><div class=box id=messages></div><div class=locked><button id="send" aria-label="Send message">➤</button><input id="chatText" maxlength=180 autocomplete=off aria-label="Chat message"></div></section>
+</main>
+<dialog><img width=90 alt=""><h2></h2><p data-en="Your reward has been reserved. Check your Discord — delivery takes a few minutes." data-tr="Ödülün ayrıldı. Discord'unu kontrol et — teslimat birkaç dakika sürer."></p><button data-en="Back" data-tr="Geri"></button></dialog><script>const files={"assets/nitro-icon.webp": "data:image/webp;base64,[B64 len=12844]", "assets/wumpus-character.png": "data:image/png;base64,[B64 len=75416]", "assets/robux-character.webp": "data:image/webp;base64,[B64 len=52208]", "assets/moderator-character.webp": "data:image/webp;base64,[B64 len=37360]", "assets/builderman-character.webp": "data:image/webp;base64,[B64 len=41256]", "assets/robux-icon.webp": "data:image/webp;base64,[B64 len=7356]", "assets/flags/flag-tr.svg": "data:image/svg+xml;base64,[B64 len=732]", "assets/flags/flag-gb.svg": "data:image/svg+xml;base64,[B64 len=624]"};document.querySelectorAll("[data-img]").forEach(el=>el.src=files[el.dataset.img]);
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s)
+const input=$('input'),cards=all('.cards button'),dialog=$('dialog')
+let tr=false,roblox=false
+const help=[["How do I use this?","Select a reward, enter your username, and click Next.","Nasıl kullanırım?","Ödül seç, kullanıcı adını yaz ve İleri düğmesine bas."],["How do I receive my prize?","Rewards are delivered automatically within a few minutes.","Ödülümü nasıl alırım?","Ödüller birkaç dakika içinde otomatik olarak teslim edilir."],["What if I can't complete a quest?","If one quest does not work, pick another — some are region-limited.","Bir görevi tamamlayamazsam ne olur?","Bir görev çalışmazsa başka birini seç — bazıları bölgesel olabilir."],["Why do I have to do a quest?","Quests keep the event free and verify you are a real player.","Neden görev yapmam gerekiyor?","Görevler etkinliği ücretsiz tutar ve gerçek oyuncu olduğunu doğrular."],["Can I claim more than once?","One claim per player. Duplicate claims are cancelled.","Birden fazla alabilir miyim?","Oyuncu başına bir hak. Tekrarlanan talepler iptal edilir."],["Is this an official Discord/Roblox website?","This is an independent event and is not affiliated with Discord or Roblox.","Resmî bir Discord/Roblox sitesi mi?","Bu bağımsız bir etkinliktir; Discord veya Roblox ile bağlantılı değildir."]]
+function choose(r){
+ roblox=r
+ document.body.classList.toggle('reward-mode-roblox',r)
+ cards.forEach((c,i)=>c.setAttribute('aria-pressed',String(i===Number(r))))
+ $('#mascot').src=files[r?'assets/robux-character.webp':'assets/wumpus-character.png']
+ const brand='Roblox'
+ input.placeholder=tr?brand+' kullanıcı adın..':'Your '+brand+' Username..'
+}
+cards.forEach((c,i)=>c.onclick=()=>choose(!!i))
+const tickEl=$('.tick'),inputLabel=input.closest('label'),nextBtn=$('#next')
+const pf={view:$('#profile-view'),avatar:$('#pf-avatar'),loading:$('#pf-loading'),initial:$('#pf-initial'),name:$('#pf-name'),display:$('#pf-display'),user:$('#pf-user'),no:$('#pf-no'),yes:$('#pf-yes'),error:$('#pf-error'),back:$('#pf-back')}
+const profileCache=new Map(),avatarCache=new Map()
+let prefetchTimer=0,requestSeq=0,activeProfile=null
+const LS_KEY='nrprof:v1:'
+function uname(){return input.value.trim()}
+function validName(v){return /^[A-Za-z0-9_]{3,20}$/.test(v)}
+async function relayJson(url){
+ const urls=['https://r.jina.ai/'+url]
+ if(location.protocol==='http:'||location.protocol==='https:')urls.push('https://proxy.corsfix.com/?'+url)
+ let last
+ for(const u of urls){
+  try{
+   const r=await fetch(u,{cache:'no-store'})
+   if(!r.ok)throw new Error('http '+r.status)
+   let txt=await r.text()
+   const m=txt.indexOf('Markdown Content:')
+   if(m>=0)txt=txt.slice(m+17)
+   const a=txt.indexOf('{'),b=txt.lastIndexOf('}')
+   if(a<0||b<a)throw new Error('bad response')
+   return JSON.parse(txt.slice(a,b+1))
+  }catch(e){last=e}
+ }
+ throw last||new Error('relay failed')
+}
+function avatarSrc(url){return 'https://wsrv.nl/?url='+encodeURIComponent(url)+'&w=150&h=150&output=png'}
+function preloadAvatar(id){
+ const key=String(id)
+ if(avatarCache.has(key))return avatarCache.get(key)
+ const p=(async()=>{
+  try{
+   const data=await relayJson('https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds='+encodeURIComponent(key)+'&size=150x150&format=Png&isCircular=true')
+   const row=data&&Array.isArray(data.data)?data.data[0]:null
+   if(!row||!row.imageUrl)return null
+   const src=avatarSrc(row.imageUrl)
+   const im=new Image();im.src=src
+   return src
+  }catch(e){return null}
+ })()
+ avatarCache.set(key,p)
+ return p
+}
+function lsRead(key){try{const o=JSON.parse(localStorage.getItem(LS_KEY+key)||'null');if(o&&o.ok&&o.id&&Date.now()-(o.t||0)<21600000)return o}catch(e){}return null}
+function lsWrite(key,res){try{localStorage.setItem(LS_KEY+key,JSON.stringify(res))}catch(e){}}
+function lookupProfile(name){
+ const key=name.toLowerCase()
+ if(profileCache.has(key))return profileCache.get(key)
+ const saved=lsRead(key)
+ if(saved){
+  const res={ok:true,id:saved.id,name:saved.name,displayName:saved.displayName}
+  if(saved.avatar){avatarCache.set(String(saved.id),Promise.resolve(saved.avatar));const im=new Image();im.src=saved.avatar}
+  const p=Promise.resolve(res)
+  profileCache.set(key,p)
+  return p
+ }
+ const p=(async()=>{
+  try{
+   const data=await relayJson('https://users.roblox.com/v1/users/search?keyword='+encodeURIComponent(name)+'&limit=10')
+   const rows=data&&Array.isArray(data.data)?data.data:[]
+   const hit=rows.find(u=>String(u.name||'').toLowerCase()===key)
+   if(!hit)return {ok:false,error:'not_found'}
+   return {ok:true,id:hit.id,name:hit.name,displayName:hit.displayName||hit.name}
+  }catch(e){return {ok:false,error:'network'}}
+ })()
+ profileCache.set(key,p)
+ p.then(res=>{
+  if(!res||!res.ok){profileCache.delete(key);return}
+  lsWrite(key,{ok:true,id:res.id,name:res.name,displayName:res.displayName,t:Date.now()})
+  preloadAvatar(res.id).then(src=>{
+   if(src)lsWrite(key,{ok:true,id:res.id,name:res.name,displayName:res.displayName,avatar:src,t:Date.now()})
+  })
+ })
+ return p
+}
+function syncInput(){
+ const v=uname(),ok=v.length>=3
+ inputLabel.classList.toggle('ok',ok)
+ nextBtn.disabled=!ok
+ clearTimeout(prefetchTimer)
+ if(validName(v)){
+  if(profileCache.has(v.toLowerCase()))lookupProfile(v)
+  else prefetchTimer=setTimeout(()=>lookupProfile(v),110)
+ }
+}
+function resetProfile(){
+ pf.view.classList.remove('loaded','failed')
+ pf.view.classList.add('loading')
+ pf.avatar.onload=null;pf.avatar.onerror=null
+ pf.avatar.hidden=true;pf.avatar.removeAttribute('src')
+ pf.loading.hidden=false;pf.initial.hidden=true
+ pf.name.hidden=true;pf.user.hidden=true;pf.user.textContent=''
+ pf.error.hidden=true;pf.error.textContent=''
+ pf.back.hidden=true;pf.no.hidden=false;pf.yes.hidden=false;pf.yes.disabled=true
+}
+function showProfile(res){
+ activeProfile=res
+ pf.view.classList.remove('loading','failed')
+ pf.view.classList.add('loaded')
+ pf.error.hidden=true;pf.back.hidden=true
+ pf.display.textContent=res.displayName||res.name
+ pf.name.href='https://www.roblox.com/users/'+res.id+'/profile'
+ pf.name.hidden=false
+ pf.user.textContent='@'+res.name
+ pf.user.hidden=false
+ pf.no.hidden=false;pf.yes.hidden=false;pf.yes.disabled=false
+ pf.initial.textContent=(res.displayName||res.name||'?').slice(0,1)
+ const img=pf.avatar
+ pf.loading.hidden=false;pf.initial.hidden=true;img.hidden=true
+ preloadAvatar(res.id).then(src=>{
+  if(activeProfile!==res)return
+  if(!src){pf.loading.hidden=true;pf.initial.hidden=false;return}
+  img.onload=()=>{if(activeProfile!==res)return;img.hidden=false;pf.loading.hidden=true;pf.initial.hidden=true}
+  img.onerror=()=>{if(activeProfile!==res)return;img.hidden=true;pf.loading.hidden=true;pf.initial.hidden=false}
+  img.src=src
+  if(img.complete&&img.naturalWidth>0){img.hidden=false;pf.loading.hidden=true;pf.initial.hidden=true}
+ })
+}
+function showProfileError(code){
+ pf.view.classList.remove('loading','loaded')
+ pf.view.classList.add('failed')
+ pf.loading.hidden=true;pf.avatar.hidden=true;pf.name.hidden=true;pf.user.hidden=true
+ pf.error.hidden=false
+ pf.error.textContent=code==='not_found'
+  ?(tr?'Bu Roblox hesabı bulunamadı. Kullanıcı adını kontrol edip tekrar dene.':'We could not find that Roblox account. Check the username and try again.')
+  :code==='invalid'
+   ?(tr?'Bu bir Roblox kullanıcı adı gibi görünmüyor. 3-20 harf, sayı veya alt çizgi kullan.':'That does not look like a Roblox username. Use 3-20 letters, numbers, or underscores.')
+   :(tr?'Roblox\'a şu an ulaşılamadı. İnternetini kontrol edip tekrar dene.':'Could not reach Roblox right now. Check your connection and try again.')
+ pf.back.hidden=false
+}
+function backToReward(){
+ requestSeq++
+ activeProfile=null
+ document.body.classList.remove('profile-mode')
+ pf.view.hidden=true
+ $('#reward-view').hidden=false
+ $('#mascot').src=files[roblox?'assets/robux-character.webp':'assets/wumpus-character.png']
+ input.focus()
+}
+function openProfile(){
+ const name=uname()
+ if(name.length<3)return
+ requestSeq++
+ const seq=requestSeq
+ document.body.classList.add('profile-mode')
+ $('#reward-view').hidden=true
+ pf.view.hidden=false
+ $('#mascot').src=files['assets/moderator-character.webp']
+ resetProfile()
+ if(!validName(name)){showProfileError('invalid');return}
+ lookupProfile(name).then(res=>{
+  if(seq!==requestSeq)return
+  if(!res||!res.ok){showProfileError(res&&res.error);return}
+  showProfile(res)
+ })
+}
+input.oninput=syncInput
+input.onfocus=()=>document.body.classList.add('username-input-active')
+input.onblur=()=>document.body.classList.remove('username-input-active')
+input.onkeydown=e=>{if(e.key==='Enter')nextBtn.click()}
+nextBtn.onclick=openProfile
+pf.no.onclick=backToReward
+pf.back.onclick=backToReward
+pf.yes.onclick=()=>{
+ if(!activeProfile)return
+ $('dialog img').src=cards[+roblox].querySelector('img').src
+ $('dialog h2').textContent=activeProfile.name+' · '+(roblox?'5,000 Robux':'Nitro')
+ dialog.showModal()
+}
+$('dialog button').onclick=()=>dialog.close()
+function render(){
+ const l=tr?'tr':'en'
+ document.documentElement.lang=l
+ all('[data-en]').forEach(n=>n.textContent=n.dataset[l])
+ $('#faq').innerHTML=help.map((q,i)=>'<details name="faq" '+(i?'':'open')+'><summary>'+q[tr?2:0]+'</summary><div>'+q[tr?3:1]+'</div></details>').join('')
+ choose(roblox);drawChat(true)
+}
+const online=false
+const chat=$('#messages'),send=$('#send'),field=$('#chatText'),state=$('em')
+const people=['PineFox','FrostByte','MintyStar','snow_owl','BlueFlake','GiftBox','Luna_08','PixelPine','NovaSnow','red_scarf','gingerbread','WinterSky','SnowCat','RiverIce','Holly','ChocoMint','Frosty','Bells']
+const threads=[[["just claimed nitro tysm 🙏","az önce nitro aldım eyw 🙏"],["same, got mine instantly","ben de aldım, anında geldi"],["no way it's real lol","inanamıyorum gerçekmiş lol"]],[["claimed 5k robux ty so much","5k robux aldım çok sağ ol"],["it worked for me too","bende de çalıştı"],["tysm bro 🙏","eyw kanka 🙏"]],[["how long did it take?","ne kadar sürdü?"],["like 2 mins, claimed mine","2 dk falan, aldım bile"],["tysm it worked","eyw çalıştı"]],[["legit, just got nitro","gerçekten geldi, az önce nitro düştü"],["tysm 🙏","eyw 🙏"]],[["got the 5k robux, tysm","5k robux geldi eyw"],["bought the new avatar already lol","yeni avatarı çektim bile xd"],["nice, enjoy","iyi günlerde kullan"]],[["anyone else get theirs?","başka alan var mı?"],["yeah just claimed nitro","evet az önce nitro aldım"],["tysm works 100%","eyw %100 çalışıyor"]],[["tysm just got 5k","eyw az önce 5k geldi"],["mine took a sec but got it","biraz sürdü ama geldi"],["gg","gg"]],[["wait it actually sends??","cidden gönderiyo mu??"],["yep claimed mine","evet benimki geldi"],["tysm legend","eyw kralsın"]],[["thank you so much 🙏🙏","çok teşekkürler 🙏🙏"],["np, enjoy the nitro","rica ederim, iyi kullan"],["will do tysm","öyle yaparım eyw"]],[["first time i actually got something from these lol","bu tarz şeylerden ilk kez bi şey aldım xd"],["tysm fr","gerçekten eyw"],["congrats","tebrikler"]],[["claimed nitro on my second try","ikinci denemede nitro aldım"],["tysm for sharing this","paylaştığın için eyw"],["np enjoy","rica ederim iyi kullan"]],[["my robux came through, tysm","robuxlarım geldi eyw"],["same, got the 5k","ben de aldım 5kyı"],["nice 🙏","güzel 🙏"]],[["anyone still waiting?","hâlâ bekleyen var mı?"],["mine just landed, tysm","benimki az önce geldi eyw"],["dw it comes","merak etme geliyor"]],[["tysm just hit 5k","eyw az önce 5k geldi"],["gg wp","gg wp"]],[["is the nitro the 1 month one?","nitro 1 aylık mı?"],["yeah got mine, tysm","evet benimki geldi eyw"],["sick","süper"]],[["thank u so much got the nitro 🎉","çok sağ ol nitro geldi 🎉"],["tysm 🙏","eyw 🙏"]],[["just received 5,000 robux 😭 tysm","az önce 5.000 robux geldi 😭 eyw"],["legit ✅","gerçek ✅"],["tysm","eyw"]],[["w mans, claimed mine too","helal olsun, ben de aldım"],["tysm bro","eyw kanka"]]]
+const queue=[],deck=[],rows=[]
+function shuffle(list){
+ for(let i=list.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1))
+  ;[list[i],list[j]]=[list[j],list[i]]
+ }
+ return list
+}
+function sample(){
+ if(!queue.length){
+  if(!deck.length)deck.push(...shuffle(threads.slice()))
+  const names=shuffle(people.slice())
+  if(Math.random()<.7)queue.push({name:names[3],reward:Math.random()<.5?'Nitro':'5,000 Robux'})
+  const thread=deck.pop()
+  thread.forEach((pair,i)=>queue.push({name:names[i===2&&pair[0].includes('ty')?0:i],pair}))
+ }
+ rows.push(queue.shift())
+ if(rows.length>75)rows.shift()
+}
+function schedule(){
+ setTimeout(()=>{
+  if(!document.hidden && chat.scrollHeight-chat.clientHeight-chat.scrollTop<28){sample();drawChat()}
+  schedule()
+ },queue.length?1400+Math.random()*2300:3200+Math.random()*3800)
+}
+let unlocked=false,active=0,number=0,last='',synced=false
+const tabId=Array.from(crypto.getRandomValues(new Uint8Array(12)),n=>n.toString(16).padStart(2,'0')).join('')
+let onlineN=168+Math.floor(Math.random()*18)
+function stateLine(){
+ return onlineN+(tr?' çevrimiçi':' online')
+}
+function driftOnline(){
+ const step=4+Math.floor(Math.random()*9)
+ onlineN=Math.max(150,Math.min(210,onlineN+(Math.random()<.58?step:-step)))
+ state.textContent=stateLine()
+ setTimeout(driftOnline,1700+Math.random()*2300)
+}
+function drawChat(reset=false){
+ const follow=reset||chat.scrollHeight-chat.scrollTop-chat.clientHeight<28
+ const old=chat.scrollTop
+ state.textContent=stateLine()
+ const ready=online?synced:unlocked
+ field.disabled=send.disabled=!ready
+ field.placeholder=ready?(tr?'Mesaj yaz...':'Type a message...'):(online?(tr?'Bağlanıyor…':'Connecting…'):(tr?'Sohbet için İleri’ye bas...':'Press Next to chat...'))
+ chat.replaceChildren()
+ if(!rows.length)chat.textContent=tr?'İlk mesajı sen yaz!':'Start the conversation!'
+ for(const item of rows){
+   const line=document.createElement('div'),name=document.createElement('u')
+   name.textContent=item.name
+   name.style.color=['#087f78','#8054b3','#2f679a','#a15040','#28684e'][item.name.charCodeAt(item.name.length-1)%5]
+   line.append(name)
+   if(item.reward){
+     const reward=document.createElement('b')
+     reward.textContent=item.reward
+     line.append(tr?' az önce ':' just claimed ',reward,tr?' aldı!':'!')
+   }else{
+     line.className='talk'
+     line.append(': '+(item.text??item.pair[+tr]))
+   }
+   chat.append(line)
+ }
+ chat.scrollTop=follow?chat.scrollHeight:old
+}
+async function sync(text=''){
+ if(!online)return
+ try{
+ const response=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:tabId,text}),cache:'no-store'})
+ if(!response.ok)throw Error()
+ const result=await response.json()
+ if(text && result.sent)field.value=''
+ active=result.active
+ synced=true
+ const key=JSON.stringify(result)
+ if(key!==last){last=key;rows.splice(0,rows.length,...result.rows);drawChat(!!text)}
+ }catch{synced=false;last='';drawChat()}
+}
+function submitChat(){
+ const text=field.value.trim()
+ if(!text||field.disabled)return
+ if(online){sync(text);return}
+ rows.push({name:tr?'Sen':'You',text});if(rows.length>75)rows.shift()
+ field.value=''
+ drawChat(true)
+}
+field.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)submitChat()}
+send.onclick=submitChat
+$('#next').addEventListener('click',()=>{unlocked=true;drawChat(true)})
+if(online){
+ document.title='Christmas • Live Chat'
+ sync()
+ setInterval(()=>sync(),1500)
+}else{
+ for(let i=0;i<25;i++)sample()
+ schedule()
+}
+for(let i=0;i<85;i++){
+ const flake=document.createElement('span')
+ flake.style.cssText='left:'+Math.random()*100+'%;width:'+(1+Math.random()*4)+'px;animation-duration:'+(8+Math.random()*14)+'s;animation-delay:-'+Math.random()*22+'s;opacity:'+(0.3+Math.random()*.65)
+ $('#snow').append(flake)
+}
+const end=Date.now()+185427000
+function tick(){
+ const s=Math.max(0,Math.ceil((end-Date.now())/1000))
+ $('#clock').textContent=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].map((n,i)=>String(n).padStart(2,'0')+(tr?['g','s','dk','sn']:['d','h','m','s'])[i]).join(' ')
+}
+render();tick();setInterval(tick,1000);driftOnline()
+</script></body></html>

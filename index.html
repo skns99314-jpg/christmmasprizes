@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06122e">
+  <meta name="description" content="Bloxgifts Christmas Rewards — choose Discord Nitro or 5,000 Robux, confirm your account and complete one quest.">
+  <title>Bloxgifts • Christmas Rewards</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="preload" as="image" href="assets/bg.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/wumpus-character.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Font preload only over http(s); file:// blocks crossorigin preloads.
+    if (location.protocol === "http:" || location.protocol === "https:") {
+      var fontPreload = document.createElement("link");
+      fontPreload.rel = "preload";
+      fontPreload.as = "font";
+      fontPreload.type = "font/woff2";
+      fontPreload.href = "assets/rubik-latin.woff2";
+      fontPreload.crossOrigin = "anonymous";
+      document.head.appendChild(fontPreload);
+    }
+  </script>
+</head>
+<body>
+  <div class="site-background"></div>
+
+  <div class="brand-particle-layer" aria-hidden="true">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:3%;--size:42px;--delay:-4s;--duration:18s;--drift:38px;--rotation:300deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:8%;--size:56px;--delay:-15s;--duration:23s;--drift:-32px;--rotation:-340deg">
+    <img src="assets/wumpus-character.png" alt="" style="--x:14%;--size:54px;--delay:-9s;--duration:20s;--drift:54px;--rotation:280deg">
+    <img src="assets/robux-character.webp" alt="" style="--x:21%;--size:64px;--delay:-19s;--duration:27s;--drift:-46px;--rotation:-320deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:29%;--size:50px;--delay:-2s;--duration:21s;--drift:35px;--rotation:360deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:36%;--size:44px;--delay:-13s;--duration:19s;--drift:-40px;--rotation:-300deg">
+    <img src="assets/builderman-character.webp" alt="" style="--x:43%;--size:66px;--delay:-22s;--duration:29s;--drift:48px;--rotation:330deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:50%;--size:46px;--delay:-7s;--duration:22s;--drift:-30px;--rotation:-360deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:57%;--size:40px;--delay:-17s;--duration:20s;--drift:42px;--rotation:280deg">
+    <img src="assets/moderator-character.webp" alt="" style="--x:64%;--size:64px;--delay:-11s;--duration:26s;--drift:-52px;--rotation:-330deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:71%;--size:52px;--delay:-25s;--duration:30s;--drift:36px;--rotation:350deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:78%;--size:42px;--delay:-5s;--duration:18s;--drift:-38px;--rotation:-290deg">
+    <img src="assets/wumpus-character.png" alt="" style="--x:84%;--size:70px;--delay:-16s;--duration:28s;--drift:50px;--rotation:320deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:91%;--size:50px;--delay:-10s;--duration:21s;--drift:-44px;--rotation:-350deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:97%;--size:38px;--delay:-24s;--duration:31s;--drift:28px;--rotation:300deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:18%;--size:58px;--delay:-28s;--duration:33s;--drift:-36px;--rotation:-320deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:33%;--size:46px;--delay:-30s;--duration:35s;--drift:40px;--rotation:360deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:48%;--size:62px;--delay:-26s;--duration:32s;--drift:-48px;--rotation:-300deg">
+    <img src="assets/wumpus-character.png" alt="" style="--x:62%;--size:54px;--delay:-21s;--duration:27s;--drift:32px;--rotation:330deg">
+    <img src="assets/robux-character.webp" alt="" style="--x:76%;--size:68px;--delay:-29s;--duration:34s;--drift:-42px;--rotation:-360deg">
+    <img src="assets/nitro-icon.webp" alt="" style="--x:88%;--size:44px;--delay:-33s;--duration:36s;--drift:34px;--rotation:315deg">
+    <img src="assets/robux-icon.webp" alt="" style="--x:12%;--size:48px;--delay:-35s;--duration:37s;--drift:-39px;--rotation:-335deg">
+    <img src="assets/builderman-character.webp" alt="" style="--x:40%;--size:62px;--delay:-31s;--duration:34s;--drift:43px;--rotation:345deg">
+    <img src="assets/moderator-character.webp" alt="" style="--x:68%;--size:60px;--delay:-37s;--duration:39s;--drift:-45px;--rotation:-315deg">
+  </div>
+
+  <div id="snow" aria-hidden="true"></div>
+
+  <main>
+    <section>
+      <h2><b>?</b> <span data-en="Help" data-tr="Yardım"></span></h2>
+      <small data-en="Have questions or issues?" data-tr="Bir sorun mu var?"></small>
+      <div class="box" id="faq"></div>
+    </section>
+
+    <article>
+      <img id="mascot" src="assets/wumpus-character.png" alt="" width="144" height="144">
+
+      <div id="reward-view">
+        <h1>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M2 7h20v5H2zM3 13h18v9H3z"/><path stroke="white" stroke-width="2" d="M12 7v15"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 7C3 10 2 1 7 2Q10 2 12 7C21 10 22 1 17 2Q14 2 12 7Z"/></svg>
+          <span data-en="Choose Your Reward" data-tr="Ödülünü Seç"></span>
+        </h1>
+        <div class="sub" data-en="What do you want to earn today?" data-tr="Bugün ne kazanmak istersin?"></div>
+
+        <div class="cards">
+          <button type="button" class="reward-card" data-reward="nitro" aria-pressed="true">
+            <img src="assets/nitro-icon.webp" alt="" width="96" height="96">
+            Nitro
+            <span data-en="Get 1 month of Nitro!" data-tr="1 aylık Nitro!"></span>
+          </button>
+          <button type="button" class="reward-card" data-reward="robux" aria-pressed="false">
+            <img src="assets/robux-icon.webp" alt="" width="96" height="96">
+            5,000 Robux
+            <span data-en="Get 5,000 Robux instantly" data-tr="Hemen 5.000 Robux al"></span>
+          </button>
+        </div>
+
+        <div class="row">
+          <label>
+            <svg width="17" height="18" viewBox="0 0 16 18" fill="currentColor"><circle cx="8" cy="5" r="4"/><rect x="1" y="10" width="14" height="7" rx="3"/></svg>
+            <input id="username" autocomplete="off" maxlength="32" aria-label="Username" placeholder="Your Discord Username..">
+            <span class="tick" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </label>
+          <button id="next" type="button" disabled>
+            <span data-en="Next" data-tr="İleri"></span>
+            <svg width="16" height="14" viewBox="0 0 16 14" fill="white"><path d="M0 1v12l8-6zM8 1v12l8-6z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="timer">
+        <svg width="17" height="16" viewBox="0 0 18 16"><path fill="white" d="M9 0L18 16H0Z"/><path stroke="#ce4545" stroke-width="2" d="M9 5v5m0 1v2"/></svg>
+        <div>
+          <small data-en="EVENT ENDS IN" data-tr="KALAN SÜRE"></small>
+          <strong id="clock"></strong>
+        </div>
+      </div>
+
+      <div id="profile-view" hidden>
+        <div class="pf-head">
+          <svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0f172a"/><path d="M7 12.4l3.3 3.3L17.2 8.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Confirm Your Profile</span>
+        </div>
+        <div class="pf-sub">Is this your Roblox account?</div>
+        <div class="pf-avatar-wrap">
+          <img id="pf-avatar" class="pf-avatar" hidden alt="">
+          <span id="pf-loading" class="pf-spin" aria-hidden="true"></span>
+          <span id="pf-initial" class="pf-initial" hidden></span>
+        </div>
+        <a id="pf-name" class="pf-name" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          <span id="pf-display"></span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"/><path d="M10 14L21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+        <div id="pf-user" class="pf-user" hidden></div>
+        <div class="pf-actions">
+          <button id="pf-no" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.7a2 2 0 0 0-2 1.7L2.3 12.7a2 2 0 0 0 2 2.3z"/><path d="M17 2h2.7A2.3 2.3 0 0 1 22 4.3v7A2.3 2.3 0 0 1 19.7 13H17"/></svg>
+            <span>No</span>
+          </button>
+          <button id="pf-yes" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.3a2 2 0 0 0 2-1.7l1.4-9a2 2 0 0 0-2-2.3z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            <span>Yes!</span>
+          </button>
+        </div>
+        <div id="pf-error" class="pf-error" hidden></div>
+        <button id="pf-back" class="pf-back" type="button" hidden>&larr; Try another username</button>
+      </div>
+
+      <div id="quest-view" hidden>
+        <h2 class="qv-title">Complete One Quest</h2>
+        <p class="qv-sub">Choose and complete just 1 quest below to receive <b id="quest-reward">Discord Nitro</b> - If one doesn't work, try another!</p>
+        <div id="quest-list" class="quest-list" aria-live="polite"></div>
+      </div>
+
+      <button id="quest-refresh" type="button" aria-label="Refresh quests" title="Refresh quests">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.7-4.4L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.7 4.4L20 16"/><path d="M20 20v-4h-4"/></svg>
+      </button>
+    </article>
+
+    <section>
+      <h2><i></i> <span data-en="Live Chat" data-tr="Canlı Sohbet"></span><em>online</em></h2>
+      <small data-en="Talk to other Players" data-tr="Diğer oyuncularla konuş"></small>
+      <div class="box" id="messages"></div>
+      <div class="locked">
+        <span class="locked-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <input id="chatText" maxlength="180" autocomplete="off" aria-label="Chat message" placeholder="Claim any prize to chat..." disabled>
+        <span class="locked-lock" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <script src="offers.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

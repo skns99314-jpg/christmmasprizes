@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+Date: Sat, 26 Dec 2026 19:46:25 GMT
+Access-Control-Allow-Origin: *
+Set-Cookie: avc=52fec6fd6060; expires=Sat, 26 Dec 2026 20:06:25 GMT; Max-Age=1200; path=/; secure; HttpOnly; SameSite=None
+Server: Apache/2.4.71 (Amazon Linux) OpenSSL/3.5.8
+X-Cache: Miss from cloudfront
+Via: 1.1 d0f4e1c001bf7988ba949b35340fcf18.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: ARN52-P1
+X-Amz-Cf-Id: xdEDPwjxDs0ajeXLEtVGX_5VnNHaPtorII4WaqgegVmD2KVDJl318w==
+

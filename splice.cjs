@@ -1,0 +1,10 @@
+const fs = require("fs");
+const p = "C:/Users/pc/Downloads/NitroChristmas/app.js";
+let s = fs.readFileSync(p, "utf8");
+const a = s.indexOf("  const people = [");
+const b = s.indexOf("  const queue = [];");
+if (a < 0 || b < 0 || b < a) throw new Error("markers not found " + a + " " + b);
+const block = fs.readFileSync("C:/Users/pc/Downloads/NitroChristmas/.temp/newchat.txt", "utf8");
+s = s.slice(0, a) + block + s.slice(b);
+fs.writeFileSync(p, s);
+console.log("spliced ok, len", s.length);
